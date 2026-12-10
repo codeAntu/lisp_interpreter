@@ -1,13 +1,13 @@
 use crate::tokenizer::Token;
 
-#[derive(Debug)]
+#[derive(Debug, PartialEq)]
 pub enum Expr {
     Number(f64),
     Operator(char),
     List(Vec<Expr>),
 }
 
-#[derive(Debug)]
+#[derive(Debug, PartialEq)]
 pub enum ParseError {
     UnexpectedEof,
     UnexpectedRightParen,
